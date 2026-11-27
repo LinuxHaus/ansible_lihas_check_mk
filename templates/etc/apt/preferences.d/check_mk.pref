@@ -1,0 +1,7 @@
+Package: check-mk-*
+Pin: version 1:2.0.0p25+dfsg-1 origin ftp.lihas.de
+Pin-Priority: -1
+
+Package: cmk-*
+Pin: version 2.1.0p3+dfsg-1 origin ftp.lihas.de
+Pin-Priority: 500
